@@ -1,9 +1,24 @@
-﻿.venv/
+# Virtual environments
+.venv/
 venv/
+env/
+
+# Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
+
+# Environment variables
 .env
 .env.*
+
+# IDE
 .vscode/
 .idea/
+
+# Logs
+logs/
+*.log
+
+# Jupyter
 .ipynb_checkpoints/
