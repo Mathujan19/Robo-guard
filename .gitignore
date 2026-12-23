@@ -22,3 +22,4 @@ logs/
 
 # Jupyter
 .ipynb_checkpoints/
+logs/*.jsonl
