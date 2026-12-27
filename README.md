@@ -158,6 +158,21 @@ When contributing:
 - Follow Python coding conventions.
 - Add tests for new functionality.
 - Document significant changes.
+## 📜 License
+
+Copyright © 2026 V MATHUJAN.
+
+This project is licensed under the **Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International
+(CC BY-NC-ND 4.0)** License.
+
+You may share this project for non-commercial purposes
+with appropriate attribution.
+
+Commercial use and redistribution of modified versions
+are not permitted without additional permission.
+
+For details, see the LICENSE file.
 
 ## License
 
